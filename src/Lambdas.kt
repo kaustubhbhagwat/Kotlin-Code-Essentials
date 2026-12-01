@@ -19,10 +19,10 @@ fun main() {
 
     println(multiLineLambda())
 
-    val singleParamlambda = { x: Int -> x * x }
-    val singleParamlambda2: (Int) -> Int = { x -> x * x }
-    println(singleParamlambda(2))
-    println(singleParamlambda2(5))
+    val singleParamLambda = { x: Int -> x * x }
+    val singleParamLambda2: (Int) -> Int = { x -> x * x }
+    println(singleParamLambda(2))
+    println(singleParamLambda2(5))
 
     val sayHi = { msg: String -> println("Hello $msg") }
     println(sayHi("Kaustubh"))

@@ -9,6 +9,7 @@ val emp = Employee()
     }
     println(emp)
 
+
     emp.let {
         println(it.name)
         println(it.age)

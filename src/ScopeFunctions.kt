@@ -1,32 +1,37 @@
 fun main() {
 
-    // let
-    var letVariable = Person4("Kasutubh","Bhagwat","Ind", 31).let {
-        it.lastName + it.name
+    // let Returns Result
+    var letVariable: Person4? = null /*Person4("Kasutubh","Bhagwat","Ind", 31).let { currentPerson ->
+
+        currentPerson.lastName + currentPerson.name
+    }*/
+    letVariable?.let {
     }
     println(letVariable)
 
-    // run
-    var runVariable =  Person4("Kasutubh","Bhagwat","Ind", 31).run {
+    // run Returns Result
+    var runVariable = null /*Person4("Kasutubh","Bhagwat","Ind", 31).run {
         this.name
-    }
-    println(runVariable)
+    }*/
+        runVariable?.run {
 
-    //with
+        }
+
+    //with Returns Result
     var withVariable =  with (Person4("Kasutubh","Bhagwat","Ind", 31)) {
         this.lastName
     }
     println(withVariable)
 
-    //apply
+    //apply Returns Object
     var applyVariable =   Person4("Kasutubh","Bhagwat","Ind", 31).apply {
         this.nationality.reversed()
     }
     println(applyVariable)
 
-    //also
-    var alsoVariable = Person4("Kasutubh","Bhagwat","Ind", 31).also {
-            it.age
+    //also Returns Object
+    var alsoVariable = Person4("Kasutubh","Bhagwat","Ind", 31).also { currentPerson->
+        currentPerson.age
     }
     println(alsoVariable)
 }
